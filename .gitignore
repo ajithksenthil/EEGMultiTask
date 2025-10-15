@@ -1,0 +1,145 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# Data files (DO NOT PUSH TO GITHUB)
+*.bdf
+*.edf
+*.fif
+*.set
+R*/
+*_mini_*/
+data/
+Data/
+dataset/
+datasets/
+
+# Model weights and checkpoints
+checkpoints/              # Training checkpoints (not pushed)
+*.pt                      # Temporary weights (not pushed)
+*.pth                     # Temporary weights (not pushed)
+*.ckpt
+*.weights
+*.h5
+*.pkl
+*.pickle
+
+# EXCEPTION: Allow final submission weights
+!final_models/*.pt
+!final_models/*.pth
+!pretrained_weights/*.pth
+
+# Logs
+*.log
+logs/
+wandb/
+tensorboard/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# System
+Thumbs.db
+.Trash-*/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Competition specific
+submission/
+outputs/
+results/
+experiments/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Large submission files
+submission.zip
+*.zip
+
+# Compiled code
+*.o
+*.a
+*.lib
+
+# Other
+.env
+.env.local
+*.tar.gz
+*.hdf5
+
+# MNE data cache
+~/mne_data/
+mne_data/
+
+# Python build artifacts
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+MANIFEST
+
+# Large source code directories (optional - uncomment if needed)
+# mamba_source/
+# startkit/
