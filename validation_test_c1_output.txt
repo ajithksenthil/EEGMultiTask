@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/Users/ajithsenthil/Desktop/EEGMultiTask/EEGMamba/train_challenge1_multi_release.py", line 21, in <module>
+    from models.model_for_challenge1 import Challenge1Model
+  File "/Users/ajithsenthil/Desktop/EEGMultiTask/EEGMamba/models/model_for_challenge1.py", line 8, in <module>
+    from models.eegmamba_hbn import EEGMambaForRegression
+  File "/Users/ajithsenthil/Desktop/EEGMultiTask/EEGMamba/models/eegmamba_hbn.py", line 5, in <module>
+    from modules.mixer_seq_simple import MixerModel
+  File "/Users/ajithsenthil/Desktop/EEGMultiTask/EEGMamba/modules/mixer_seq_simple.py", line 14, in <module>
+    from mamba_ssm.models.config_mamba import MambaConfig
+  File "/Users/ajithsenthil/Desktop/EEGMultiTask/venv/lib/python3.13/site-packages/mamba_ssm/__init__.py", line 3, in <module>
+    from mamba_ssm.ops.selective_scan_interface import selective_scan_fn, mamba_inner_fn
+  File "/Users/ajithsenthil/Desktop/EEGMultiTask/venv/lib/python3.13/site-packages/mamba_ssm/ops/selective_scan_interface.py", line 18, in <module>
+    from mamba_ssm.ops.triton.layer_norm import _layer_norm_fwd
+  File "/Users/ajithsenthil/Desktop/EEGMultiTask/venv/lib/python3.13/site-packages/mamba_ssm/ops/triton/layer_norm.py", line 16, in <module>
+    import triton
+ModuleNotFoundError: No module named 'triton'
